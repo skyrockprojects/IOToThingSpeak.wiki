@@ -30,4 +30,17 @@ With POST request, you always need to specify what you are going to post (or sel
 
 ---
 
+### 3. Response from an API request
+When you want to buy (aka `GET`) or sell (aka `POST`) your phone at a shop (aka `interface`), what do get in return?
+
+**GET request**: You get what you asked for. In this example, it is a mobile phone.
+
+**POST request**: You get a message specifying whether or not your request was successful. In this example, you get a nod or an "okay, no problem" from the shop owner.
+
+How does this response look like in actual response to an API request? The response has a **header** and a **body**. These parts contain information like whether or not the API request was successful and other data, mostly in form of a JSON object.
+
+---
+
+### 4. Actual examples of API requests
+
 
