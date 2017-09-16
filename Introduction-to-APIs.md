@@ -23,6 +23,7 @@ You go to the shop to “request” to “sell” or “post” a new phone: POS
 Let’s say if you don’t ask for a specific type of phone, the shop sells a “default” phone. 
 
 **GET request without parameters**: you get the default phone/information (“give me what you have”)
+
 **GET request without parameters**: you get the phone with specified parameters (“give me phones with dual SIM and 5.5 inch screen”)
 
 With POST request, you always need to specify what you are going to post (or sell, in this example).
