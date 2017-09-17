@@ -135,4 +135,8 @@ This is what it should look like:<br>
     },
 ...
 ```
+---
 
+### 5. Using GET request to fetch data from ThingSpeak
+
+[Need write API from HsienYu to continue]
