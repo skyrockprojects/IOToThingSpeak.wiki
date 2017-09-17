@@ -102,4 +102,37 @@ This is what it should look like:<br>
 
 #### 4.1.2 GET request with parameters
 
-Suppose you want to get all posts of from a particular user (say with userId = 5). 
+Suppose you want to get all posts of from a particular user (say with userId = 5). You want to provide `userId` as a parameter to your GET request. You can do so by appending `?` to your URL and providing parameter name(s) with value(s) like so:
+
+**Request URL**: https://jsonplaceholder.typicode.com/posts**?userId=5**
+
+**What are you asking for**: All posts with userId=5
+
+This is what it should look like:<br>
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/get_request_3.png)
+
+**Response**:
+
+```javascript
+[
+    {
+        "userId": 5,
+        "id": 41,
+        "title": "non est facere",
+        "body": "molestias id nostrum\nexcepturi molestiae dolore omnis repellendus quaerat saepe\nconsectetur iste quaerat tenetur asperiores accusamus ex ut\nnam quidem est ducimus sunt debitis saepe"
+    },
+    {
+        "userId": 5,
+        "id": 42,
+        "title": "commodi ullam sint et excepturi error explicabo praesentium voluptas",
+        "body": "odio fugit voluptatum ducimus earum autem est incidunt voluptatem\nodit reiciendis aliquam sunt sequi nulla dolorem\nnon facere repellendus voluptates quia\nratione harum vitae ut"
+    },
+    {
+        "userId": 5,
+        "id": 43,
+        "title": "eligendi iste nostrum consequuntur adipisci praesentium sit beatae perferendis",
+        "body": "similique fugit est\nillum et dolorum harum et voluptate eaque quidem\nexercitationem quos nam commodi possimus cum odio nihil nulla\ndolorum exercitationem magnam ex et a et distinctio debitis"
+    },
+...
+```
+
