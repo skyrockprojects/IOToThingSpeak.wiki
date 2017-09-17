@@ -43,4 +43,38 @@ How does this response look like in actual response to an API request? The respo
 
 ### 4. Actual examples of API requests
 
+#### What you will need
+Postman: https://www.getpostman.com/
 
+We will send some API requests to this link: https://jsonplaceholder.typicode.com and take a look at what we get as a response:
+
+#### 4.1 GET requests:
+
+**Request URL**: https://jsonplaceholder.typicode.com/posts
+
+**What are you asking for**: All posts
+
+**How to you send it**: Provide the following information in POSTMAN software:
+
+Request type: GET<br>
+Request URL: https://jsonplaceholder.typicode.com/posts<br>
+This is what it should look like:<br>
+
+Hit send. You just sent a GET request.
+
+**What you get**: You get all posts in the form of a JSON object. Don't worry if you don't know what a JSON object is. We will deal with it later. This is a sample response:
+```javascript
+[
+    {
+        "userId": 1,
+        "id": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+        "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+    },
+    {
+        "userId": 1,
+        "id": 2,
+        "title": "qui est esse",
+        "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+    },
+```
