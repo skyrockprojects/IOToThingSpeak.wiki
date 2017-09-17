@@ -104,7 +104,7 @@ This is what it should look like:<br>
 
 Suppose you want to get all posts of from a particular user (say with userId = 5). You want to provide `userId` as a parameter to your GET request. You can do so by appending `?` to your URL and providing parameter name(s) with value(s) like so:
 
-**Request URL**: https://jsonplaceholder.typicode.com/posts**?userId=5**
+**Request URL**: https://jsonplaceholder.typicode.com/posts?userId=5
 
 **What are you asking for**: All posts with userId=5
 
