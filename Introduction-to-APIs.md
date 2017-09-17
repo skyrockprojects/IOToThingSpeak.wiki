@@ -59,6 +59,7 @@ We will send some API requests to this link: https://jsonplaceholder.typicode.co
 Request type: GET<br>
 Request URL: https://jsonplaceholder.typicode.com/posts<br>
 This is what it should look like:<br>
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/get_request_1.png)
 
 Hit send. You just sent a GET request.
 
