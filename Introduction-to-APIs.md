@@ -138,5 +138,5 @@ This is what it should look like:<br>
 ---
 
 ### 5. Using GET request to fetch data from ThingSpeak
+[ThingSpeak](https://thingspeak.com) is platform for Internet of Things, we can test and get or post data and parsing data easier. Now we are going to showing you the bsiac interface of thingspeak website and how to use GET request to send data from arduino to webserver by esp8266 wifi module.
 
-[Need write API from HsienYu to continue]
