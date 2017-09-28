@@ -138,15 +138,38 @@ This is what it should look like:<br>
 ---
 
 ### 5. Using GET request to fetch data from ThingSpeak
+
 [ThingSpeak](https://thingspeak.com) is platform for Internet of Things, we can test and get or post data and parsing data easier. Now we are going to showing you the bsiac interface of thingspeak website and how to use GET request to send data from arduino to webserver by esp8266 wifi module.
 
 1. sign up a new account of thingspeak.
+
 ![](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_1.png)
+
 2. go to channel setting
+
 ![](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_2.png)
 add field which you want your data to be.
+
 3. check your API key page
+
 ![](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_3.png)
+
 We are just using GET http request for sending data to server, so copy and remember the URL address. 
+
+**Arduino & esp8266 Wifi module**
+
+There are many ways to work with esp8266, it's a wifi module which can be programed and run indivisually as microcontroller(ex. arduino...). But we are going to use arduino that connected with esp8266 to send our sensor data. 
+
+_The basic wiring:_
+![](http://www.geekstips.com/wp-content/uploads/2016/12/ESP8266-WiFi-ESP-01-aansluiten-via-Arduino.jpg)
+
+**!!!!!!!!!!caution!!!!!!!!!!!!!**
+
+Because we are going to use the arduino on board serial port as well, so we need an extra serial for esp8266. Here we are going to use softserial library for that, and define our softSerial pin as 2 (rx) 3(tx). We need to cconnect 'tx pin to soft rx pin' and 'rx pin to soft tx' from esp8266 to arduino. 
+
+Now we are ready to go!
+
+
+
 
 
