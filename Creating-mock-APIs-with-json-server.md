@@ -111,6 +111,7 @@ Get all persons with first_name Ethan.
 
 Add the string `?first_name=Ethan` to the enter of URL to get a list of all persons.
 __Request URL__: http://localhost:3000/persons?first_name=Ethan
+
 __Result__:
 ```json
 [
@@ -127,6 +128,7 @@ Get all persons named Ethan or Mylo.
 
 Add the string `?first_name=Ethan&first_name=Mylo` to the enter of URL to get a list of all persons.
 __Request URL__: http://localhost:3000/persons?first_name=Ethan&first_name=Mylo
+
 __Result__:
 ```json
 [
@@ -150,6 +152,7 @@ Get all persons with pulse_rate greater than 70.
 Add `_gte` to the parameter you want to filter results on. In this case, you want to filter results based on `pulse_rate`. Hence, you will write `pulse_rate_gte` like so:
 
 __Request URL__: http://localhost:3000/persons?pulse_rate_gte=70
+
 __Result__:
 ```json
 [
