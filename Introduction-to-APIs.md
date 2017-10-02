@@ -169,9 +169,6 @@ Because we are going to use the arduino on board serial port as well, so we need
 
 Now we are ready to go, let's jump to new topic! 
 
-
-
-
-
+[Arduino to Thingspeak](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Arduino-to-Thingspeak)
 
 
