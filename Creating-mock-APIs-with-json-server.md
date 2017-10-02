@@ -53,5 +53,29 @@ json-server pulse.json
 
 ### Calling APIs using Postman
 
+If everything goes well, `json-server` should set up a server at `http://localhost:3000/`. Let's open POSTMAN and call the following APIs:
+
+#### API to get all persons
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_get_persons.png)
+
+#### API to get person with ID 1
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_get_persons_1.png)
+
+#### API to add a new person - POST request
+
+For a POST request, we need to:
+
+* send the server what we need to post (in this case, it is the details of the new person): this is done in BODY of the POST request.
+* tell the format of content in BODY: this is done in HEADER of the POST request.
+
+__Body of POST request__:
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_post_body.png)
+
+__Header of POST request__:
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_post_header.png)
 
 
