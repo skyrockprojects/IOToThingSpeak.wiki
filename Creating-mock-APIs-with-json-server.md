@@ -148,8 +148,10 @@ __Result__:
 Get all persons with pulse_rate greater than 70.
 
 Add `_gte` to the parameter you want to filter results on. In this case, you want to filter results based on `pulse_rate`. Hence, you will write `pulse_rate_gte` like so:
+
 __Request URL__: http://localhost:3000/persons?pulse_rate_gte=70
 __Result__:
+```json
 [
     {
         "id": 1,
@@ -164,3 +166,4 @@ __Result__:
         "phone": "345-543-3456"
     }
 ]
+```
