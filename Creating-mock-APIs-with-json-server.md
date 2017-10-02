@@ -44,5 +44,14 @@ cd skyrock-mock-apis
 }
 ```
 
+4. Set up the server
+```
+json-server pulse.json
+```
+
+---
+
+### Calling APIs using Postman
+
 
 
