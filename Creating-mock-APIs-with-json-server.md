@@ -12,6 +12,8 @@ In this wiki, we will learn how to create mock APIs. We will use an `npm` module
 
 ---
 
+### Installing `json-server` and creating files
+
 Make sure you have `node.js` installed on your system.
 
 1. Install `json-server`
@@ -19,7 +21,22 @@ Make sure you have `node.js` installed on your system.
 npm install -g json-server
 ```
 
-2. 
+2. Create a new directory to store mock data. 
+```
+mkdir skyrock-mock-apis
+cd skyrock-mock-apis
+```
+
+3. Create a new `.json` file and add some (mock) data to it. Note that the data should be in form of a [json object](https://www.w3schools.com/js/js_json_objects.asp)
+```
+{
+  "persons": [
+    { "id": 1, "first_name": "Ethan", "pulse_rate": "78",  "phone": "123-321-1234" },
+    { "id": 1, "first_name": "Mylo", "pulse_rate": "65",  "phone": "234-432-2345" },
+    { "id": 1, "first_name": "Ryan", "pulse_rate": "81",  "phone": "345-543-3456" }
+  ]
+}
+```
 
 
 
