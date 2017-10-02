@@ -167,7 +167,9 @@ _The basic wiring:_
 
 Because we are going to use the arduino on board serial port as well, so we need an extra serial for esp8266. Here we are going to use softserial library for that, and define our softSerial pin as 2 (rx) 3(tx). We need to cconnect 'tx pin to soft rx pin' and 'rx pin to soft tx' from esp8266 to arduino. 
 
-Now we are ready to go!
+Now we are ready to go, let's jump to new topic! 
+
+
 
 
 
