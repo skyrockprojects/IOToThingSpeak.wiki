@@ -78,4 +78,22 @@ __Header of POST request__:
 
 ![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_post_header.png)
 
+Now if you send a GET request to fetch all persons, you should see not three but four persons:
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_post_result.png)
+
+#### API to modify an existing entry - PUT request
+
+Let's modify the `pulse_rate` of person with id 4 to 64. Again, we need to set the header and body of the request like so:
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_put_header.png)
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_put_body.png)
+
+Now if you send a GET request to fetch all persons, you should see the corrected pulse rate for person with id 4:
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_put_result.png)
+
+
+
 
