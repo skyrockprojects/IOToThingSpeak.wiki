@@ -171,4 +171,4 @@ Now we are ready to go, let's jump to new topic!
 
 [Arduino to Thingspeak](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Arduino-to-Thingspeak)
 
-
+:+1: 
