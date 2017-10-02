@@ -1,4 +1,10 @@
-### What we are building
+### What are we building
+
+We will create a platform which can display pulse rate of any student. This platform can be useful for doctors or medical centers.
+
+---
+
+### Why are we are building it
 
 A set of mock APIs which can be used for creating a fast prototype of an app that fetches data using a APIs.
 
@@ -27,7 +33,7 @@ mkdir skyrock-mock-apis
 cd skyrock-mock-apis
 ```
 
-3. Create a new `.json` file and add some (mock) data to it. Note that the data should be in form of a [json object](https://www.w3schools.com/js/js_json_objects.asp)
+3. Create a new `.json` file and add some (mock) data to it. Note that the data should be in form of a [json object](https://www.w3schools.com/js/js_json_objects.asp). We will call this file `pulse.json`.
 ```
 {
   "persons": [
