@@ -94,6 +94,11 @@ Now if you send a GET request to fetch all persons, you should see the corrected
 
 ![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_put_result.png)
 
+#### API to remove an entry - DELETE request
 
+Let's remove the fourth entry. This can be done by sending a DELETE request to the address of the above person only!
 
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_delete.png)
+
+![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_delete_result.png)
 
