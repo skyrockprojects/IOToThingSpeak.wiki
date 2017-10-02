@@ -102,3 +102,65 @@ Let's remove the fourth entry. This can be done by sending a DELETE request to t
 
 ![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/json-server_delete_result.png)
 
+---
+
+### Sending advanced GET requests
+
+#### Searching by name
+Get all persons with first_name Ethan.
+
+Add the string `?first_name=Ethan` to the enter of URL to get a list of all persons.
+__Request URL__: http://localhost:3000/persons?first_name=Ethan
+__Result__:
+```json
+[
+    {
+        "id": 1,
+        "first_name": "Ethan",
+        "pulse_rate": "78",
+        "phone": "123-321-1234"
+    }
+]
+```
+
+Get all persons named Ethan or Mylo.
+
+Add the string `?first_name=Ethan&first_name=Mylo` to the enter of URL to get a list of all persons.
+__Request URL__: http://localhost:3000/persons?first_name=Ethan&first_name=Mylo
+__Result__:
+```json
+[
+    {
+        "id": 1,
+        "first_name": "Ethan",
+        "pulse_rate": "78",
+        "phone": "123-321-1234"
+    },
+    {
+        "id": 2,
+        "first_name": "Mylo",
+        "pulse_rate": "65",
+        "phone": "234-432-2345"
+    }
+]
+```
+
+Get all persons with pulse_rate greater than 70.
+
+Add `_gte` to the parameter you want to filter results on. In this case, you want to filter results based on `pulse_rate`. Hence, you will write `pulse_rate_gte` like so:
+__Request URL__: http://localhost:3000/persons?pulse_rate_gte=70
+__Result__:
+[
+    {
+        "id": 1,
+        "first_name": "Ethan",
+        "pulse_rate": "78",
+        "phone": "123-321-1234"
+    },
+    {
+        "id": 3,
+        "first_name": "Ryan",
+        "pulse_rate": "81",
+        "phone": "345-543-3456"
+    }
+]
